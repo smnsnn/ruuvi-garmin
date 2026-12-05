@@ -1,0 +1,49 @@
+RUUVI BLE — versione 1.0 sperimentale
+Per Garmin Venu 2 Plus (venu2plus) e RuuviTag Pro 3 in 1.
+
+INSTALLAZIONE
+1. Collega l'orologio al computer con il cavo USB dati Garmin.
+2. Apri la memoria del dispositivo (su Windows: Esplora file > Questo PC).
+3. Copia RuuviBLE.prg nella cartella GARMIN/APPS del dispositivo.
+   Non copiare il file ZIP né il codice sorgente.
+4. Espelli/scollega l'orologio in modo sicuro.
+5. Premi il pulsante superiore per aprire l'elenco app/attività
+   e seleziona Ruuvi BLE (eventualmente aggiungila ai preferiti).
+6. Avvicina il RuuviTag acceso. Attendi qualche secondo.
+
+USO
+Mostra temperatura (°C), umidità (%), tensione della batteria (V),
+contatore dei movimenti (Mov.) e potenza del segnale (dBm).
+Se trova più sensori, segue il primo ricevuto senza alternarli.
+Tocca il display o premi il pulsante di selezione per azzerare
+la scelta e cercare nuovamente il sensore. Se il segnale manca
+da oltre 20 secondi, i dati sono indicati come non aggiornati.
+Esci con il pulsante indietro per fermare la scansione.
+Non richiede pairing, Internet, telefono o Gateway.
+L'app è gratuita e legge i messaggi BLE RAWv2 (formato 5).
+Non modifica la configurazione del sensore e non registra lo
+storico delle misure né i dati durante le attività sportive.
+
+RISOLUZIONE PROBLEMI
+Verifica con Ruuvi Station sul telefono che il sensore trasmetta.
+Il RuuviTag deve avere il formato di trasmissione RAWv2 abilitato
+(normale impostazione predefinita dei RuuviTag Pro recenti).
+Se la ricerca non va a buon fine, aggiorna il firmware Garmin,
+avvicina il sensore, chiudi e riapri l'app e verifica che Bluetooth
+sia attivo. Non tentare di abbinarlo dal menu Sensori e accessori.
+Per disinstallare, elimina esclusivamente RuuviBLE.prg da GARMIN/APPS.
+
+STATO
+Compilato con successo mediante il compilatore ufficiale Garmin
+Connect IQ SDK 9.3.0 per il target venu2plus, versione release.
+Non testato su un orologio fisico né con un RuuviTag reale.
+Il codice sorgente Monkey C originale è incluso per modifiche.
+Per ricompilare: installare Garmin Connect IQ SDK Manager e il
+device Venu 2 Plus, estensione Monkey C di Visual Studio Code,
+aprire la cartella del progetto, generare una propria chiave
+sviluppatore e usare Monkey C: Build for Device > Venu 2 Plus.
+
+Documentazione:
+https://developer.garmin.com/connect-iq/connect-iq-basics/your-first-app/
+https://developer.garmin.com/connect-iq/device-reference/venu2plus/
+https://docs.ruuvi.com/communication/bluetooth-advertisements/data-format-5-rawv2

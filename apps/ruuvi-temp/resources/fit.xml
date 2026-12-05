@@ -1,0 +1,6 @@
+<resources>
+  <fitContributions>
+    <fitField id="0" displayInChart="true" sortOrder="0" precision="1" chartTitle="@Strings.TempName" dataLabel="@Strings.TempName" unitLabel="@Strings.TempUnits" fillColor="#E57B37"/>
+    <fitField id="1" displayInChart="true" sortOrder="1" precision="1" chartTitle="@Strings.HumidityName" dataLabel="@Strings.HumidityName" unitLabel="@Strings.HumidityUnits" fillColor="#3695DF"/>
+  </fitContributions>
+</resources>

@@ -1,0 +1,7 @@
+<strings>
+  <string id="AppName">Ruuvi Temp</string>
+  <string id="TempName">Temperatura Ruuvi</string>
+  <string id="HumidityName">Umidità Ruuvi</string>
+  <string id="TempUnits">°C</string>
+  <string id="HumidityUnits">%</string>
+</strings>

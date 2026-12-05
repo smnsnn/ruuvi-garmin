@@ -1,0 +1,40 @@
+RUUVI TEMP 1.0 — campo dati Connect IQ per Garmin Venu 2 Plus
+
+INSTALLAZIONE
+Copia RuuviTemp.prg nella cartella GARMIN/APPS usando OpenMTP sul Mac.
+Se hai gia installato RuuviBike.prg, rimuovi il vecchio campo e il relativo file prima di copiare RuuviTemp.prg (stesso ID).
+Non cancellare RuuviBLE.prg: si tratta di una seconda applicazione con ID separato.
+Scollega il Garmin e, se necessario, riavvialo.
+
+ATTIVAZIONE NELLE ATTIVITA ORIGINALI (BICI, ESCURSIONISMO, CORSA...)
+1. Tieni premuto il pulsante inferiore del Venu 2 Plus.
+2. Apri Impostazioni > Attività e app > scegli l'attivita.
+3. Seleziona le impostazioni dell'attivita > Pagine dati / Schermate dati.
+4. Scegli una pagina e Modifica campi dati.
+5. Seleziona un campo libero o da sostituire, poi Connect IQ > Ruuvi Temp.
+6. Torna all'attività e verifica il valore Ruuvi °C.
+Se non compare subito, prova una pagina con un solo campo dati e poi
+usa la disposizione desiderata. Garmin può limitare a due i campi Connect IQ.
+
+USO
+La lettura del sensore avviene in automatico tramite BLE RAWv2 (formato 5).
+Il campo mostra la temperatura del RuuviTag in °C con una cifra decimale.
+Durante la ricerca o dopo 20 secondi senza dati validi mostra --.
+Se ci sono più RuuviTag, il campo conserva il primo identificativo ricevuto.
+Per selezionarne un altro, esci dalla schermata attività dopo aver salvato
+o chiuso l'attività e riapri tenendo vicino soltanto il sensore desiderato.
+La temperatura e l'umidità sono inviate ai campi sviluppatore del file FIT
+quando disponibili. Non cambia i campi nativi Garmin. I grafici dedicati
+in Garmin Connect possono non essere visibili per app caricate via USB:
+la piattaforma può richiedere la pubblicazione Connect IQ.
+L'umidità non occupa un secondo campo sul display.
+Non sono necessari smartphone, Internet, Gateway o pairing manuale.
+
+STATO
+Compilazione ufficiale Garmin SDK 9.3.0 riuscita per venu2plus.
+Non testato su orologio fisico. La logica di lettura BLE deriva dal
+progetto Ruuvi BLE già verificato dall'utente sul suo Venu 2 Plus.
+Verificare sul dispositivo il funzionamento durante l'attività e la
+registrazione nel FIT con una breve prova prima di un giro lungo.
+Per disinstallare, togliere il campo dalle schermate dati ed eliminare
+soltanto RuuviTemp.prg; lasciare RuuviBLE.prg invariato.

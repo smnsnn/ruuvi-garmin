@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application id="98c0b8f14eac4ce8aa3dd20716e55a73" type="watch-app" name="@Strings.AppName" entry="RuuviApp" launcherIcon="@Drawables.LauncherIcon" minSdkVersion="3.1.0">
+        <iq:products><iq:product id="venu2plus"/></iq:products>
+        <iq:permissions><iq:uses-permission id="BluetoothLowEnergy"/></iq:permissions>
+        <iq:languages><iq:language>ita</iq:language><iq:language>eng</iq:language></iq:languages>
+    </iq:application>
+</iq:manifest>
