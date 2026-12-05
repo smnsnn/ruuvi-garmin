@@ -1,0 +1,25 @@
+# Garmin build outputs and IDE settings
+/build/
+/dist/
+**/bin/
+**/gen/
+**/mir/
+**/internal-mir/
+*.prg.debug.xml
+*-fit_contributions.json
+*.iq
+*.prg
+!release/v1.0.0/*.prg
+.vscode/
+.idea/
+.DS_Store
+# Never commit signing material, credentials or SDK files
+*.der
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+sdk/
+tmp-sdk/
